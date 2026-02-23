@@ -1,0 +1,19 @@
+services:
+  idf:
+    build:
+      context: ./docker
+      dockerfile: Dockerfile
+    volumes:
+      - .:/project
+      - ./build:/project/build
+      - idf-tools-cache:/root/.espressif
+    working_dir: /project
+    environment:
+      - IDF_TARGET=esp32
+      - ESPRESSIF_LICENSE_ACCEPTED=1
+    stdin_open: true
+    tty: true
+
+volumes:
+  idf-tools-cache:
+    driver: local

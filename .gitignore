@@ -1,0 +1,35 @@
+# Build
+build/
+sdkconfig
+sdkconfig.old
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Compiled
+*.o
+*.obj
+*.elf
+*.bin
+*.map
+*.hex
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Temporary
+*.tmp
+*.temp

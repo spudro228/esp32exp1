@@ -1,0 +1,9 @@
+# Настройки OLED дисплея находятся в:
+# Component config -> SSD1306 Configuration
+#
+# По умолчанию для ESP32:
+# - I2C Interface
+# - 128x64 Panel
+# - SDA = GPIO21
+# - SCL = GPIO22
+# - RESET = -1 (не используется)
